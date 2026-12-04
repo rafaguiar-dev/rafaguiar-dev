@@ -1,26 +1,20 @@
 <a href="https://rafaguiar-dev.github.io/"><img src="assets/banner.svg" width="100%" alt="Rafael Aguiar, AI Automation Engineer"></a>
 
-Hi, I'm Rafael. I work as a Senior AI Creator in Direct Response, making AI video for international VSLs and ads, and I write tools to automate the repetitive parts of that job.
+Hi, I'm Rafael. I work in Direct Response, making AI video for VSLs and ads in the international market, and I build my own tools so the repetitive parts of that work run on their own.
 
-I came from video editing. Most of what's here started as a way to stop doing the same task by hand.
+I came from video editing, so I care as much about the final cut as about the code behind it.
 
-### Projects
+### What I work on
 
-| Project | What it does |
-|:--|:--|
-| [Avatarize](https://github.com/rafaguiar-dev/avatarize) | Windows app that turns a photo plus audio (or text) into a talking avatar video, using your own HeyGen account through their official MCP server. |
-| [LoopVideo](https://github.com/rafaguiar-dev/loopvideo) | Windows app that turns one image into a 2:30 talking loop for VSLs, with Kling and FFmpeg. It asks before spending credits. |
-| [Portfolio](https://github.com/rafaguiar-dev/rafaguiar-dev.github.io) | My site, [rafaguiar-dev.github.io](https://rafaguiar-dev.github.io/). Plain HTML, CSS and a canvas, no framework. |
+- AI video for ads and VSLs: avatars, voice, motion and edit
+- Pipelines that take a video from script to finished edit with less manual work
+- Small desktop apps and integrations between the tools a creative team already uses
 
-### Personal project
+Most of it is private, built for real campaigns.
 
-A production pipeline for my own YouTube channel. From a topic, it writes the script, generates narration and visuals, and then either renders an MP4 or builds an editable CapCut project, which is where I finish the edit by hand. Python and self-hosted n8n, with a small FastAPI panel to run it. The target cost is about US$1 per video; narration is 88% of that, and rendering takes 58% of the time. The code is private.
+### Stack
 
-### Tools I use
-
-- **Code:** Python, FastAPI, JavaScript (Chrome extensions), FFmpeg, Whisper
-- **Automation:** n8n, Playwright, REST APIs, webhooks, MCP
-- **AI:** HeyGen, Kling, MiniMax, ElevenLabs, Magnific, Higgsfield, Claude
+Python, FFmpeg, n8n, Playwright, REST APIs, MCP and Claude, plus the usual generative models for video, image and voice.
 
 ### Contact
 
@@ -32,13 +26,15 @@ Remote, based in Brazil (UTC−3). Portuguese native, English intermediate/advan
 <summary>Em português</summary>
 <br>
 
-Oi, sou Rafael Aguiar. Trabalho como IA Creator Sênior em Direct Response, fazendo vídeo com IA para VSLs e anúncios do mercado internacional, e escrevo ferramentas para automatizar a parte repetitiva desse trabalho.
+Oi, sou Rafael Aguiar. Trabalho com Direct Response, fazendo vídeo com IA para VSLs e anúncios do mercado internacional, e crio minhas próprias ferramentas para a parte repetitiva desse trabalho rodar sozinha.
 
-Vim da edição de vídeo. Quase tudo aqui começou como um jeito de parar de fazer a mesma tarefa à mão.
+Vim da edição de vídeo, então ligo tanto pro corte final quanto pro código por trás dele.
 
-- **Avatarize:** app para Windows que transforma foto + áudio (ou texto) em vídeo de avatar falando, usando a sua conta HeyGen.
-- **LoopVideo:** app para Windows que transforma uma imagem em um loop de fala de 2:30 para VSL.
-- **Projeto pessoal:** um pipeline para o meu canal no YouTube. A partir de um tema, ele escreve o roteiro, gera narração e imagens e monta o vídeo (MP4 ou projeto do CapCut, onde eu termino a edição à mão).
+- Vídeo com IA para anúncios e VSLs: avatar, voz, motion e edição
+- Pipelines que levam o vídeo do roteiro até a edição final com menos trabalho manual
+- Apps de desktop e integrações entre as ferramentas que o time criativo já usa
+
+Quase tudo é privado, feito para campanhas reais.
 
 Trabalho remoto, no Brasil. [LinkedIn](https://www.linkedin.com/in/rafaguiar-dev/) · [rafaguiar.dev@gmail.com](mailto:rafaguiar.dev@gmail.com)
 
